@@ -392,42 +392,10 @@
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Nadcházející akce (3 karty) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
             
-            <!-- Event Card 1 -->
-            <div class="bg-[#faf8f5] rounded-3xl overflow-hidden border border-[#11457e]/10 flex flex-col premium-card">
-                <div class="p-8 flex-1">
-                    <div class="flex items-center justify-between mb-6">
-                        <span class="bg-[#11457e]/10 text-[#11457e] font-michroma text-[9px] px-3 py-1.5 rounded-full uppercase font-bold">
-                            <span class="lang-cz">Networking</span>
-                            <span class="lang-en">Networking</span>
-                        </span>
-                        <span class="text-xs text-[#11457e]/60 font-medium">17:00 - 20:00 GST</span>
-                    </div>
-                    
-                    <div class="font-michroma text-2xl text-[#d7141a] mb-2 font-bold">28. ŘÍJNA</div>
-                    
-                    <h3 class="font-michroma text-base text-[#11457e] mb-4 font-bold">
-                        <span class="lang-cz">Oslava svátku, začátku působení krajanského spolku Czech Club Abu Dhabi & Networking</span>
-                        <span class="lang-en">Czech National Evening & Networking</span>
-                    </h3>
-                    
-                    <p class="text-xs text-[#11457e]/70 leading-relaxed font-light mb-6">
-                        <span class="lang-cz">Neformální setkání krajanů v prostorách jediného pivovaru Craft by Side Hustle v Abú Dhabí.</span>
-                        <span class="lang-en">A festive gathering celebrating Czech National Day in Craft Abu Dhabi.</span>
-                    </p>
-                </div>
-                
-                <div class="p-8 pt-0 border-t border-[#11457e]/10 mt-auto flex items-center justify-between">
-                    <span class="text-xs text-[#11457e]/70 font-medium">Craft by Side Hustle, Abu Dhabi</span>
-                    <button onclick="openEventModal('Oslava svátku & Networking (28. října)')" class="text-xs font-michroma text-[#11457e] font-bold hover:text-[#d7141a] transition-colors cursor-pointer bg-transparent border-0 p-0">
-                        <span class="lang-cz">Registrovat →</span>
-                        <span class="lang-en">Register →</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Event Card 2 -->
+            <!-- Event Card 1: Mikuláš -->
             <div class="bg-[#faf8f5] rounded-3xl overflow-hidden border border-[#11457e]/10 flex flex-col premium-card">
                 <div class="p-8 flex-1">
                     <div class="flex items-center justify-between mb-6">
@@ -460,7 +428,40 @@
                 </div>
             </div>
 
-            <!-- Event Card 3 -->
+            <!-- Event Card 2: Vánoční projížďka na lodi (Nová akce) -->
+            <div class="bg-[#faf8f5] rounded-3xl overflow-hidden border border-[#11457e]/10 flex flex-col premium-card">
+                <div class="p-8 flex-1">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="bg-[#11457e]/10 text-[#11457e] font-michroma text-[9px] px-3 py-1.5 rounded-full uppercase font-bold">
+                            <span class="lang-cz">Speciální akce</span>
+                            <span class="lang-en">Special Event</span>
+                        </span>
+                        <span class="text-xs text-[#11457e]/60 font-medium">Prosinec / December</span>
+                    </div>
+                    
+                    <div class="font-michroma text-2xl text-[#d7141a] mb-2 font-bold">PROSINEC</div>
+                    
+                    <h3 class="font-michroma text-base text-[#11457e] mb-4 font-bold">
+                        <span class="lang-cz">Vánoční projížďka spolku na lodi</span>
+                        <span class="lang-en">Club Christmas Boat Cruise</span>
+                    </h3>
+                    
+                    <p class="text-xs text-[#11457e]/70 leading-relaxed font-light mb-6">
+                        <span class="lang-cz">Sváteční plavba a setkání členů klubu v předvánočním Abú Dhabí.</span>
+                        <span class="lang-en">Festive cruise and club member gathering in pre-Christmas Abu Dhabi.</span>
+                    </p>
+                </div>
+                
+                <div class="p-8 pt-0 border-t border-[#11457e]/10 mt-auto flex items-center justify-between">
+                    <span class="text-xs text-[#11457e]/70 font-medium">Abu Dhabi</span>
+                    <span class="text-xs font-michroma text-[#11457e]/70 font-medium">
+                        <span class="lang-cz">Více informací brzy</span>
+                        <span class="lang-en">More info soon</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Event Card 3: Navrhněte další -->
             <div class="bg-[#faf8f5] rounded-3xl overflow-hidden border border-[#11457e]/10 flex flex-col premium-card">
                 <div class="p-8 flex-1">
                     <div class="flex items-center justify-between mb-6">
@@ -499,6 +500,54 @@
             </div>
 
         </div>
+
+        <!-- Proběhlé akce (Sekce) -->
+        <div class="text-center max-w-3xl mx-auto mb-12 pt-8 border-t border-[#11457e]/10">
+            <h3 class="font-michroma text-xl md:text-2xl text-[#11457e] mb-2">
+                <span class="lang-cz">Proběhlé akce</span>
+                <span class="lang-en">Past Events</span>
+            </h3>
+            <p class="text-[#11457e]/60 text-xs font-light">
+                <span class="lang-cz">Akce, které jsme společně úspěšně uskutečnili.</span>
+                <span class="lang-en">Events we have successfully organized together.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Past Event Card: 28. října -->
+            <div class="bg-gray-50 rounded-3xl overflow-hidden border border-gray-200 flex flex-col opacity-85">
+                <div class="p-8 flex-1">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="bg-gray-200 text-gray-700 font-michroma text-[9px] px-3 py-1.5 rounded-full uppercase font-bold">
+                            <span class="lang-cz">Proběhlo / Completed</span>
+                            <span class="lang-en">Completed</span>
+                        </span>
+                        <span class="text-xs text-gray-500 font-medium">17:00 - 20:00 GST</span>
+                    </div>
+                    
+                    <div class="font-michroma text-2xl text-gray-400 mb-2 font-bold">28. ŘÍJNA</div>
+                    
+                    <h3 class="font-michroma text-base text-[#11457e] mb-4 font-bold">
+                        <span class="lang-cz">Oslava svátku, začátku působení krajanského spolku Czech Club Abu Dhabi & Networking</span>
+                        <span class="lang-en">Czech National Evening & Networking</span>
+                    </h3>
+                    
+                    <p class="text-xs text-[#11457e]/70 leading-relaxed font-light mb-6">
+                        <span class="lang-cz">Neformální setkání krajanů v prostorách jediného pivovaru Craft by Side Hustle v Abú Dhabí.</span>
+                        <span class="lang-en">A festive gathering celebrating Czech National Day in Craft Abu Dhabi.</span>
+                    </p>
+                </div>
+                
+                <div class="p-8 pt-0 border-t border-gray-200 mt-auto flex items-center justify-between">
+                    <span class="text-xs text-gray-500 font-medium">Craft by Side Hustle, Abu Dhabi</span>
+                    <span class="text-xs font-michroma text-gray-400 font-semibold">
+                        <span class="lang-cz">Uskutečněno</span>
+                        <span class="lang-en">Finished</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
     </div>
 </section>
 
@@ -583,6 +632,69 @@
         </form>
     </div>
 </section>
+
+<!-- Event Registration Modal -->
+<div id="event-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="bg-[#0a2c52] text-white rounded-3xl p-8 max-w-md w-full shadow-2xl border border-white/10 relative">
+        <button onclick="closeEventModal()" class="absolute top-6 right-6 text-white/70 hover:text-white p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        
+        <div class="mb-6 text-center">
+            <span class="font-michroma text-[#dcb991] tracking-[0.2em] uppercase text-[9px] font-bold block mb-1">Registrace na akci</span>
+            <h3 id="modal-event-title" class="font-michroma text-base text-white font-bold">Název akce</h3>
+        </div>
+
+        <form id="event-registration-form" action="https://formspree.io/f/xvkzqvgd" method="POST" onsubmit="handleEventFormSubmit(event)" class="space-y-4">
+            <input type="hidden" id="hidden-event-name" name="eventName" value="">
+            
+            <div>
+                <label class="block font-michroma text-[9px] uppercase text-white/80 mb-1.5">Jméno a Příjmení *</label>
+                <input type="text" name="fullName" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/40 focus:outline-none focus:border-[#dcb991] text-sm" placeholder="Jan Novák">
+            </div>
+
+            <div>
+                <label class="block font-michroma text-[9px] uppercase text-white/80 mb-1.5">E-mailová adresa *</label>
+                <input type="email" name="email" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/40 focus:outline-none focus:border-[#dcb991] text-sm" placeholder="jan.novak@example.cz">
+            </div>
+
+            <div>
+                <label class="block font-michroma text-[9px] uppercase text-white/80 mb-1.5">Mobil *</label>
+                <input type="tel" name="phone" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/40 focus:outline-none focus:border-[#dcb991] text-sm" placeholder="+971 50 123 4567">
+            </div>
+
+            <div>
+                <label class="block font-michroma text-[9px] uppercase text-white/80 mb-1.5">Počet osob *</label>
+                <input type="number" name="numberOfPeople" min="1" value="1" required class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/40 focus:outline-none focus:border-[#dcb991] text-sm">
+            </div>
+
+            <button type="submit" id="event-submit-btn" class="w-full bg-gradient-to-r from-[#dcb991] to-[#a88760] text-[#0a2c52] font-michroma uppercase font-bold text-[10px] py-3.5 rounded-xl tracking-widest hover:opacity-95 transition-opacity shadow-lg mt-2">
+                Odeslat registraci
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- Custom Modal Notice (Success popup) -->
+<div id="modal-notice" class="fixed inset-0 z-[70] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="bg-white rounded-3xl p-8 max-w-md w-full text-center shadow-2xl border border-[#11457e]/10">
+        <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <h3 class="font-michroma text-lg text-[#11457e] mb-2 font-bold">
+            <span class="lang-cz">Děkujeme za registraci!</span>
+            <span class="lang-en">Thank you for registering!</span>
+        </h3>
+        <p class="text-xs text-[#11457e]/70 leading-relaxed mb-6 font-light">
+            <span class="lang-cz">Vaše přihláška byla úspěšně přijata. Brzy vás budeme kontaktovat s podrobnostmi.</span>
+            <span class="lang-en">Your application has been received. We will contact you shortly with further details.</span>
+        </p>
+        <button onclick="closeModal()" class="bg-[#11457e] text-white font-michroma text-[10px] uppercase font-bold px-6 py-3 rounded-full w-full hover:bg-[#d7141a] transition-colors">
+            <span class="lang-cz">Zavřít</span>
+            <span class="lang-en">Close</span>
+        </button>
+    </div>
+</div>
 
 <!-- FOOTER -->
 <footer class="bg-white relative pt-12 pb-8 border-t border-gray-200">
@@ -790,42 +902,6 @@
             modal.classList.add('opacity-0', 'pointer-events-none');
         }
     }
-
-    /* Pop-up Pozvánka Functions */
-    function openPromoPopup() {
-        const popup = document.getElementById('promo-popup');
-        const card = document.getElementById('promo-popup-card');
-        if (popup && card) {
-            popup.classList.remove('opacity-0', 'pointer-events-none');
-            popup.classList.add('opacity-100', 'pointer-events-auto');
-            card.classList.remove('scale-95');
-            card.classList.add('scale-100');
-        }
-    }
-
-    function closePromoPopup() {
-        const popup = document.getElementById('promo-popup');
-        const card = document.getElementById('promo-popup-card');
-        if (popup && card) {
-            popup.classList.remove('opacity-100', 'pointer-events-auto');
-            popup.classList.add('opacity-0', 'pointer-events-none');
-            card.classList.remove('scale-100');
-            card.classList.add('scale-95');
-        }
-    }
-
-    // Automatické zobrazení pop-upu po načtení stránky (s mírnou prodlevou 500 ms)
-    window.addEventListener('DOMContentLoaded', () => {
-        setTimeout(openPromoPopup, 500);
-    });
-
-    // Zavření kliknutím na tmavé pozadí mimo kartu letáku
-    document.addEventListener('click', (e) => {
-        const popup = document.getElementById('promo-popup');
-        if (e.target === popup) {
-            closePromoPopup();
-        }
-    });
 </script>
 
 </body>
